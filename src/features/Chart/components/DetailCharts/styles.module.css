@@ -1,0 +1,17 @@
+.root {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.pies {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 16px;
+
+  @media (min-width: 36em) {
+    flex-direction: row;
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "candle": {
+    "tooltip": {
+      "min": "Минимум: {{minPrice, formatfloat}}",
+      "max": "Максимум: {{maxPrice, formatfloat}}",
+      "open": "Открытие: {{startPrice, formatfloat}}",
+      "close": "Закрытие: {{endPrice, formatfloat}}",
+      "avg": "Средняя цена: {{avgPrice, formatfloat}}",
+      "news": "Средняя новость: {{avgNews, formatfloat}}"
+    }
+  },
+  "pie": {
+    "title": {
+      "start": "Капитал на старте торгов",
+      "end": "Капитал по оканчанию торгов"
+    },
+    "legend": {
+      "RISK": "Рисковый",
+      "NORMAL": "Нормальный",
+      "STRATEGIC": "Стратег"
+    },
+    "valueFormat": "${{value}}"
+  },
+  "line": {
+    "xAxis": "Транзакции",
+    "yAxis": "Цена",
+    "legend": {
+      "news": "Новость",
+      "price": "Цена"
+    },
+    "tooltip": {
+      "label": "Транзакция: {{label}}",
+      "price": "Цена: ${{price}}",
+      "news": "Новость: {{news, formatNews}}"
+    }
+  }
+}

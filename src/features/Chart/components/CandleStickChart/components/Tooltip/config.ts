@@ -1,0 +1,2 @@
+export const DEFAULT_TOOLTIP_WIDTH = 180;
+export const DEFAULT_TOOLTIP_HEIGHT = 165;

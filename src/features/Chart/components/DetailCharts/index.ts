@@ -1,0 +1,1 @@
+export { DetailCharts } from "./DetailCharts";
